@@ -1,0 +1,192 @@
+{
+  "name": "@kiokku/skills-pack",
+  "version": "0.1.0",
+  "description": "Kiokku\u2019s curated Agent Skills pack",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kiokku/skills-pack.git"
+  },
+  "files": [
+    "README.md"
+  ],
+  "skills": [
+    {
+      "source": "Kiokku/skills",
+      "ref": "e126205847f6b9238de2580e741eaa8af9f66e69",
+      "skills": [
+        "mow-repo2ebook"
+      ]
+    },
+    {
+      "source": "emilkowalski/skills",
+      "ref": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
+      "skills": [
+        "animate",
+        "animate-expo",
+        "animation-performance",
+        "animation-vocabulary",
+        "apple-design",
+        "ask-emil",
+        "ask-sonner",
+        "break-ui",
+        "choreograph",
+        "emil-design-eng",
+        "find-animation-opportunities",
+        "gestures",
+        "improve-animations",
+        "learn-taste",
+        "mobile-native",
+        "pick-ui-library",
+        "prototype",
+        "remove-animations",
+        "review-animations",
+        "write-swift"
+      ]
+    },
+    {
+      "source": "GoogleChrome/modern-web-guidance",
+      "ref": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "skills": [
+        "modern-web-guidance"
+      ]
+    },
+    {
+      "source": "img2threejs/img2threejs",
+      "ref": "0c0c49bc168e648dbaf9c8c080474de0b3a941b6",
+      "skills": [
+        "img2threejs"
+      ]
+    },
+    {
+      "source": "hh0592821/baoyu-design",
+      "ref": "d68c2445bf7fbd94f6223f91c1fbc1ebdfef530f",
+      "skills": [
+        "claude-dashboard",
+        "claude-design",
+        "claude-design-system",
+        "claude-motion",
+        "claude-slides",
+        "claude-whiteboard",
+        "dataviz",
+        "motion-director"
+      ]
+    },
+    {
+      "source": "hh0592821/baoyu-design/.claude/skills/release-skills",
+      "ref": "d68c2445bf7fbd94f6223f91c1fbc1ebdfef530f",
+      "skills": [
+        "release-skills"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "skills": [
+        "claude-handoff",
+        "code-review",
+        "codebase-design",
+        "diagnosing-bugs",
+        "domain-modeling",
+        "grilling",
+        "pr",
+        "research",
+        "scaffold-exercises",
+        "setup-pre-commit",
+        "tdd",
+        "wizard",
+        "writing-beats",
+        "writing-for-agents",
+        "writing-fragments",
+        "writing-shape"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "62f43a18177be6ec82da242e59ffbc490a4c22ea",
+      "skills": [
+        "caveman",
+        "edit-article",
+        "obsidian-vault",
+        "request-refactor-plan",
+        "write-a-skill"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "3e3ca9b9fa007614c65fab70469127b25841881d",
+      "skills": [
+        "design-an-interface"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "1bb95954ef0d06ba4d64a9c267fb75f57c614a1f",
+      "skills": [
+        "resolving-merge-conflicts"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "0e512432538d4063477752c4ca9b13b56411c122",
+      "skills": [
+        "zoom-out"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "16a2a5cd00b4416f673f4ff38c7971a04dd708e7",
+      "skills": [
+        "writing-great-skills"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "ff3ee1dda50d636b4e25b1ba269d25d6d5784164",
+      "skills": [
+        "to-issues"
+      ]
+    },
+    {
+      "source": "mattpocock/skills",
+      "ref": "cef541c8888c2297923bdd843659ccf9252a4674",
+      "skills": [
+        "to-prd"
+      ]
+    },
+    {
+      "source": "morluto/rea/.agents/skills/reverse-engineer-anything",
+      "ref": "1c00958431c4b3d691e2607890473acabe12cbb3",
+      "skills": [
+        "reverse-engineer-anything"
+      ]
+    },
+    {
+      "source": "oil-oil/oil-ui",
+      "ref": "f0febcebb4cefc11069c53bc895c11cb75960f5d",
+      "skills": [
+        "oil-ui"
+      ]
+    },
+    {
+      "source": "op7418/Humanizer-zh",
+      "ref": "f4518a8eab97b8bfebc66a89d34320a89bef6930",
+      "skills": [
+        "humanizer-zh"
+      ]
+    },
+    {
+      "source": "pbakaus/impeccable/.agents/skills/impeccable",
+      "ref": "5b00d74e3b1cf63755ddba87c59fc85b0b6eed43",
+      "skills": [
+        "impeccable"
+      ]
+    },
+    {
+      "source": "tt-a1i/archify/archify",
+      "ref": "f52dc31789b8babc4b0ecf1e15b90a2412d12903",
+      "skills": [
+        "archify"
+      ]
+    }
+  ]
+}
